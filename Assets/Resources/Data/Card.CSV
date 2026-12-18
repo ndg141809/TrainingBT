@@ -1,0 +1,18 @@
+카드ID,카드 이름,훈련 종류,훈련 단계,시작 장수,피해 속성,타격당 피해,타격 횟수,방어,카드 설명
+CardID,CardName,TrainType,TrainStage,StartCount,DamageType,Damage,HitCount,Block,CardInfo
+int,string,string,int,int,string,int,int,int,string
+10001,기본 베기,basic,0,2,physical,5,1,0,적에게 {DamageType} 피해를 {Damage} 줍니다.
+10002,기본 마탄,basic,0,2,magic,5,1,0,적에게 {DamageType} 피해를 {Damage} 줍니다.
+10003,기본 방어,basic,0,2,none,0,0,5,내가 방어도를 {Block} 얻습니다.
+11101,베기,sword,1,0,physical,9,1,0,적에게 {DamageType} 피해를 {Damage} 줍니다.
+11201,연속 베기,sword,2,0,physical,6,2,0,적에게 {DamageType} 피해를 {Damage}씩 {HitCount}회 줍니다.
+11301,돌진 베기,sword,3,0,physical,16,1,0,적에게 {DamageType} 피해를 {Damage} 줍니다.
+11401,필살 일섬,sword,4,0,physical,20,1,0,적에게 {DamageType} 피해를 {Damage} 줍니다.
+12101,버티기,stamina,1,0,none,0,0,7,내가 방어도를 {Block} 얻습니다.
+12201,반격,stamina,2,0,physical,6,1,5,내가 방어도를 {Block} 얻고 적에게 {DamageType} 피해를 {Damage} 줍니다.
+12301,철벽,stamina,3,0,none,0,0,11,내가 방어도를 {Block} 얻습니다.
+12401,마력 역습,stamina,4,0,magic,12,1,8,내가 방어도를 {Block} 얻고 적에게 {DamageType} 피해를 {Damage} 줍니다.
+13101,화염구,magic,1,0,magic,9,1,0,적에게 {DamageType} 피해를 {Damage} 줍니다.
+13201,연쇄 번개,magic,2,0,magic,6,2,0,적에게 {DamageType} 피해를 {Damage}씩 {HitCount}회 줍니다.
+13301,얼음 창,magic,3,0,magic,16,1,0,적에게 {DamageType} 피해를 {Damage} 줍니다.
+13401,운석 낙하,magic,4,0,magic,20,1,0,적에게 {DamageType} 피해를 {Damage} 줍니다.
