@@ -1,18 +1,18 @@
-Ä«µåID,Ä«µå ÀÌ¸§,ÈÆ·Ã Á¾·ù,ÈÆ·Ã ´Ü°è,½ÃÀÛ Àå¼ö,ÇÇÇØ ¼Ó¼º,Å¸°İ´ç ÇÇÇØ,Å¸°İ È½¼ö,¹æ¾î,Ä«µå ¼³¸í
+ï»¿ì¹´ë“œID,ì¹´ë“œ ì´ë¦„,í›ˆë ¨ ì¢…ë¥˜,í›ˆë ¨ ë‹¨ê³„,ì‹œì‘ ì¥ìˆ˜,í”¼í•´ ì†ì„±,íƒ€ê²©ë‹¹ í”¼í•´,íƒ€ê²© íšŸìˆ˜,ë°©ì–´,ì¹´ë“œ ì„¤ëª…
 CardID,CardName,TrainType,TrainStage,StartCount,DamageType,Damage,HitCount,Block,CardInfo
 int,string,string,int,int,string,int,int,int,string
-10001,±âº» º£±â,basic,0,2,physical,5,1,0,Àû¿¡°Ô {DamageType} ÇÇÇØ¸¦ {Damage} Áİ´Ï´Ù.
-10002,±âº» ¸¶Åº,basic,0,2,magic,5,1,0,Àû¿¡°Ô {DamageType} ÇÇÇØ¸¦ {Damage} Áİ´Ï´Ù.
-10003,±âº» ¹æ¾î,basic,0,2,none,0,0,5,³»°¡ ¹æ¾îµµ¸¦ {Block} ¾ò½À´Ï´Ù.
-11101,º£±â,sword,1,0,physical,9,1,0,Àû¿¡°Ô {DamageType} ÇÇÇØ¸¦ {Damage} Áİ´Ï´Ù.
-11201,¿¬¼Ó º£±â,sword,2,0,physical,6,2,0,Àû¿¡°Ô {DamageType} ÇÇÇØ¸¦ {Damage}¾¿ {HitCount}È¸ Áİ´Ï´Ù.
-11301,µ¹Áø º£±â,sword,3,0,physical,16,1,0,Àû¿¡°Ô {DamageType} ÇÇÇØ¸¦ {Damage} Áİ´Ï´Ù.
-11401,ÇÊ»ì ÀÏ¼¶,sword,4,0,physical,20,1,0,Àû¿¡°Ô {DamageType} ÇÇÇØ¸¦ {Damage} Áİ´Ï´Ù.
-12101,¹öÆ¼±â,stamina,1,0,none,0,0,7,³»°¡ ¹æ¾îµµ¸¦ {Block} ¾ò½À´Ï´Ù.
-12201,¹İ°İ,stamina,2,0,physical,6,1,5,³»°¡ ¹æ¾îµµ¸¦ {Block} ¾ò°í Àû¿¡°Ô {DamageType} ÇÇÇØ¸¦ {Damage} Áİ´Ï´Ù.
-12301,Ã¶º®,stamina,3,0,none,0,0,11,³»°¡ ¹æ¾îµµ¸¦ {Block} ¾ò½À´Ï´Ù.
-12401,¸¶·Â ¿ª½À,stamina,4,0,magic,12,1,8,³»°¡ ¹æ¾îµµ¸¦ {Block} ¾ò°í Àû¿¡°Ô {DamageType} ÇÇÇØ¸¦ {Damage} Áİ´Ï´Ù.
-13101,È­¿°±¸,magic,1,0,magic,9,1,0,Àû¿¡°Ô {DamageType} ÇÇÇØ¸¦ {Damage} Áİ´Ï´Ù.
-13201,¿¬¼â ¹ø°³,magic,2,0,magic,6,2,0,Àû¿¡°Ô {DamageType} ÇÇÇØ¸¦ {Damage}¾¿ {HitCount}È¸ Áİ´Ï´Ù.
-13301,¾óÀ½ Ã¢,magic,3,0,magic,16,1,0,Àû¿¡°Ô {DamageType} ÇÇÇØ¸¦ {Damage} Áİ´Ï´Ù.
-13401,¿î¼® ³«ÇÏ,magic,4,0,magic,20,1,0,Àû¿¡°Ô {DamageType} ÇÇÇØ¸¦ {Damage} Áİ´Ï´Ù.
+10001,ê¸°ë³¸ ë² ê¸°,basic,0,2,physical,5,1,0,ì ì—ê²Œ {DamageType} í”¼í•´ë¥¼ {Damage} ì¤ë‹ˆë‹¤.
+10002,ê¸°ë³¸ ë§ˆíƒ„,basic,0,2,magic,5,1,0,ì ì—ê²Œ {DamageType} í”¼í•´ë¥¼ {Damage} ì¤ë‹ˆë‹¤.
+10003,ê¸°ë³¸ ë°©ì–´,basic,0,2,none,0,0,5,ë‚´ê°€ ë°©ì–´ë„ë¥¼ {Block} ì–»ìŠµë‹ˆë‹¤.
+11101,ë² ê¸°,sword,1,0,physical,9,1,0,ì ì—ê²Œ {DamageType} í”¼í•´ë¥¼ {Damage} ì¤ë‹ˆë‹¤.
+11201,ì—°ì† ë² ê¸°,sword,2,0,physical,6,2,0,ì ì—ê²Œ {DamageType} í”¼í•´ë¥¼ {Damage}ì”© {HitCount}íšŒ ì¤ë‹ˆë‹¤.
+11301,ëŒì§„ ë² ê¸°,sword,3,0,physical,16,1,0,ì ì—ê²Œ {DamageType} í”¼í•´ë¥¼ {Damage} ì¤ë‹ˆë‹¤.
+11401,í•„ì‚´ ì¼ì„¬,sword,4,0,physical,20,1,0,ì ì—ê²Œ {DamageType} í”¼í•´ë¥¼ {Damage} ì¤ë‹ˆë‹¤.
+12101,ë²„í‹°ê¸°,stamina,1,0,none,0,0,7,ë‚´ê°€ ë°©ì–´ë„ë¥¼ {Block} ì–»ìŠµë‹ˆë‹¤.
+12201,ë°˜ê²©,stamina,2,0,physical,6,1,5,ë‚´ê°€ ë°©ì–´ë„ë¥¼ {Block} ì–»ê³  ì ì—ê²Œ {DamageType} í”¼í•´ë¥¼ {Damage} ì¤ë‹ˆë‹¤.
+12301,ì² ë²½,stamina,3,0,none,0,0,11,ë‚´ê°€ ë°©ì–´ë„ë¥¼ {Block} ì–»ìŠµë‹ˆë‹¤.
+12401,ë§ˆë ¥ ì—­ìŠµ,stamina,4,0,magic,12,1,8,ë‚´ê°€ ë°©ì–´ë„ë¥¼ {Block} ì–»ê³  ì ì—ê²Œ {DamageType} í”¼í•´ë¥¼ {Damage} ì¤ë‹ˆë‹¤.
+13101,í™”ì—¼êµ¬,magic,1,0,magic,9,1,0,ì ì—ê²Œ {DamageType} í”¼í•´ë¥¼ {Damage} ì¤ë‹ˆë‹¤.
+13201,ì—°ì‡„ ë²ˆê°œ,magic,2,0,magic,6,2,0,ì ì—ê²Œ {DamageType} í”¼í•´ë¥¼ {Damage}ì”© {HitCount}íšŒ ì¤ë‹ˆë‹¤.
+13301,ì–¼ìŒ ì°½,magic,3,0,magic,16,1,0,ì ì—ê²Œ {DamageType} í”¼í•´ë¥¼ {Damage} ì¤ë‹ˆë‹¤.
+13401,ìš´ì„ ë‚™í•˜,magic,4,0,magic,20,1,0,ì ì—ê²Œ {DamageType} í”¼í•´ë¥¼ {Damage} ì¤ë‹ˆë‹¤.
